@@ -3,7 +3,6 @@ import downloadImg from '../../assets/icon-downloads.png'
 import ratingImg from '../../assets/icon-ratings.png'
 import { formatDownloads } from '../../Utility/formatDownloads';
 const Apps = ({data}) => {
-    console.log(data)
     const {image, title, downloads, ratingAvg} = data
     return (
         
