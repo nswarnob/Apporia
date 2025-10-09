@@ -22,11 +22,11 @@ const Navbar = () => {
     <div className="navbar bg-base-100 shadow-sm inter px-12 ">
       <div className="navbar-start gap-2">
         <Link to="/" ><img src={Logo} alt="logo" className="h-10" /></Link>
-        <Link to="/"><a className=" text-blue-800 font-bold text-xl md:block lg:block hidden">HERO.IO</a></Link>
+        <Link to="/"><p className=" text-blue-800 font-bold text-xl md:block lg:block hidden">HERO.IO</p></Link>
       </div>
       <div className="navbar-center"><ul className="flex text-xl font-medium">{links}</ul></div>
       <div className="navbar-end">
-        <Link to="https://github.com/nswarnob" > <a className="btn btn-primary text-xl"><img src={Github} alt="" /> <p className="hidden md:flex lg:flex">Contribute</p> </a></Link>
+        <Link to="https://github.com/nswarnob" > <button className="btn btn-primary text-xl"><img src={Github} alt="" /> <p className="hidden md:flex lg:flex">Contribute</p> </button></Link>
       </div>
     </div>
   );
