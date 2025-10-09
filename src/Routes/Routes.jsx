@@ -4,6 +4,7 @@ import Error from "../Pages/Error/Error";
 import Home from "../Components/Home/Home";
 import AllApps from "../Components/AllApps/AllApps";
 import Installation from "../Components/Installation/Installation";
+import AppDetails from "../Pages/AppDetails/AppDetails";
 
 export const router = createBrowserRouter([
   {
@@ -31,6 +32,14 @@ export const router = createBrowserRouter([
         path: "/install",
         Component: Installation,
       },
+      {
+        path:"/appdetails/:id",
+        Component: AppDetails,
+        loader: async()=>{
+          const res = await fetch('./appData.json')
+          return res.json()
+        } 
+      }
     ],
   },
 ]);
