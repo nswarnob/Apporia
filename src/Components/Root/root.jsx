@@ -5,9 +5,9 @@ import Footer from '../../Pages/Footer/Footer';
 import { ToastContainer } from 'react-toastify';
 import Spinner from '../Spinner/Spinner';
 
-const root = () => {
+const Root = () => {
  
-    const navigation = useNavigation;
+    const navigation = useNavigation();
     const isLoading = navigation.state === "loading"
 
     return (
@@ -26,4 +26,4 @@ const root = () => {
     );
 };
 
-export default root;    
+export default Root;    
