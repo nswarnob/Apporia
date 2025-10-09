@@ -1,7 +1,7 @@
 import React from 'react';
 import Banner from '../../Pages/Header/Banner';
 import Trusted from '../../Pages/Header/Trusted';
-import { useLoaderData } from 'react-router';
+import { Link, useLoaderData } from 'react-router';
 import Apps from '../AllApps/Apps';
 
 
@@ -10,7 +10,7 @@ const Home = () => {
   const Data = useLoaderData();
 
     return (
-        <div >
+        <div className='text-center' >
             <Banner></Banner>
               <Trusted></Trusted>
 
@@ -23,6 +23,7 @@ const Home = () => {
                     Data.map(data=> <Apps key={data.id} data={data} ></Apps> )
                 }
               </div>
+              <Link to="/apps" ><button className="btn btn-primary m-10" >Show All</button></Link>
         </div>
     );
 };
