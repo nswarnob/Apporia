@@ -9,7 +9,7 @@ const Installation = () => {
   const [sortOrder, setSortOrder] = useState([]);
 
   useEffect(() => {
-    const savedInstalledData = JSON.parse(localStorage.getItem(""));
+    const savedInstalledData = JSON.parse(localStorage.getItem("installedApps"));
     if (savedInstalledData) return setInstalledData(savedInstalledData);
   }, []);
 
@@ -28,7 +28,7 @@ const Installation = () => {
     toast(`Uninstalled ${title} successfully!`);
     setInstalledData(updatedData);
 
-    localStorage.setItem("", JSON.stringify(updatedData));
+    localStorage.setItem("inStalledApps", JSON.stringify(updatedData));
   };
 
   return (
@@ -57,9 +57,9 @@ const Installation = () => {
         </div>
       </div>
 
-      <div className="space-y-3 px-8">
+      <div className="space-y-3 md:px-8 px-2">
         {sortedApp.map((s) => (
-          <div className="flex items-center justify-between p-6 just bg-base-100 shadow-sm rounded-lg">
+          <div className="flex items-center justify-between md:p-6 p-2 just bg-base-100 shadow-sm rounded-lg">
             <div className="flex items-center gap-5">
               <img src={s.image} className="h-20" alt="installed apps" />
               <div>

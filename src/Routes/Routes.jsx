@@ -14,29 +14,29 @@ export const router = createBrowserRouter([
     children: [
       {
         index:true,
-        Component: Home,
+        element:<Home></Home>,
         loader: async()=>{
-          const res = await fetch('./appData.json')
+          const res = await fetch('/appData.json')
           return res.json()
         } 
       },
       {
-        path: "/apps",
-        Component: AllApps,
+        path: "apps",
+        element:<AllApps></AllApps>,
         loader: async()=>{
-          const res = await fetch('./appData.json')
+          const res = await fetch('/appData.json')
           return res.json()
         } 
       },
       {
-        path: "/install",
-        Component: Installation,
+        path: "install",
+       element:<Installation></Installation>,
       },
       {
         path:"/appdetails/:id",
-        Component: AppDetails,
+        element: <AppDetails></AppDetails>,
         loader: async()=>{
-          const res = await fetch('./appData.json')
+          const res = await fetch('/appData.json')
           return res.json()
         } 
       }

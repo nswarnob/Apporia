@@ -9,10 +9,10 @@ const Navbar = () => {
       <NavLink to="/">
         <li className="mr-5">Home</li>
       </NavLink>
-      <NavLink to="/apps">
+      <NavLink to="apps">
         <li className="mr-5">Apps</li>
       </NavLink>
-      <NavLink to="/install">
+      <NavLink to="install">
         <li className="mr-2">Installation</li>
       </NavLink>
     </>
